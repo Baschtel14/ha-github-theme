@@ -50,5 +50,3 @@ jobs:
         with:
           category: theme
           comment: "false"
-          # The original themes have no license, so this repository has none either
-          ignore: license

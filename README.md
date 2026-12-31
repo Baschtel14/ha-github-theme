@@ -45,3 +45,7 @@ frontend:
 ```
 
 If you copied the theme by hand before, delete the old file. Otherwise the same theme name exists twice.
+
+## License
+
+[MIT](LICENSE) for the work in this repository. The theme is based on [GitHub Light Theme](https://github.com/einschmidt/github_light_theme) and [GitHub Dark Theme](https://github.com/einschmidt/github_dark_theme) by [@einschmidt](https://github.com/einschmidt), which do not state a license.
