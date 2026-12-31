@@ -1,0 +1,54 @@
+name: Validate
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+  schedule:
+    - cron: "0 0 * * 1"
+  workflow_call:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  theme:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Check the theme file
+        run: |
+          pip install --quiet yamllint
+          yamllint -d '{rules: {key-duplicates: enable}}' themes
+          python3 - <<'PY'
+          import re, sys, yaml
+
+          themes = yaml.safe_load(open("themes/github-theme.yaml", encoding="utf-8"))
+          errors = []
+          for name, theme in themes.items():
+              modes = theme.pop("modes")
+              if set(modes) != {"light", "dark"}:
+                  errors.append(f"{name}: light and dark mode are required")
+              for mode, values in modes.items():
+                  for key, value in {**theme, **values}.items():
+                      if not isinstance(value, str):
+                          errors.append(f"{name}/{mode}: {key} has no text value (missing quotes?)")
+                      elif value.startswith("#") and not re.fullmatch(r"#([0-9a-fA-F]{3}|[0-9a-fA-F]{6}|[0-9a-fA-F]{8})", value):
+                          errors.append(f"{name}/{mode}: {key} has the invalid color {value}")
+          for error in errors:
+              print(f"::error::{error}")
+          sys.exit(bool(errors))
+          PY
+
+  hacs:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: hacs/action@main
+        with:
+          category: theme
+          comment: "false"
+          # The original themes have no license, so this repository has none either
+          ignore: license
