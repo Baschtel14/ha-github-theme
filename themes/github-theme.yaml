@@ -1,0 +1,561 @@
+Github Theme:
+  modes:
+    light:
+      # Header
+      app-header-background-color: "#24292e"
+      app-header-text-color: "#fafbfc"
+      app-theme-color: "#F6F8FA"
+
+      # Main Interface Colors
+      primary-color: "#0366d6"
+      light-primary-color: "var(--primary-color)"
+      dark-primary-color: "#005cc5"
+      primary-background-color: "#F6F8FA"
+      secondary-background-color: "#fafbfc"
+      divider-color: "#e1e4e8"
+      accent-color: "var(--primary-color)"
+
+      # Text
+      primary-text-color: "#2f363d"
+      secondary-text-color: "#57606a"
+      text-primary-color: "#fafbfc"
+      disabled-text-color: "#8c959f"
+
+      # 2026.10: semantische Text-/Surface-Tokens an Theme koppeln
+      # (neue Komponenten lesen ha-color-text-*, nicht primary-text-color)
+      ha-color-text-primary: var(--primary-text-color)
+      ha-color-text-secondary: var(--secondary-text-color)
+      ha-color-text-disabled: var(--disabled-text-color)
+      ha-color-surface-default: var(--card-background-color)
+      rgb-accent-color: "3, 102, 214"
+
+      # Sidebar
+      sidebar-background-color: "#FFFFFF"
+      sidebar-icon-color: "#6a737d"
+      sidebar-text-color: "#2f363d"
+      sidebar-selected-background-color: var(--primary-background-color)
+      sidebar-selected-icon-color: var(--primary-color)
+      sidebar-selected-text-color: var(--sidebar-selected-icon-color)
+
+      # Icons / States
+      state-icon-color: "#6a737d"
+      state-icon-active-color: var(--primary-color)
+      state-icon-unavailable-color: var(--disabled-text-color)
+      state-inactive-color: var(--disabled-text-color)
+      paper-item-icon-color: var(--state-icon-color)
+      paper-item-icon-active-color: var(--state-icon-active-color)
+
+      # Cards / Surfaces
+      card-background-color: "#FFFFFF"
+      ha-card-background: var(--card-background-color)
+      ha-card-border-radius: "6px"
+      ha-card-border-width: "1px"
+      ha-card-border-color: "#e1e4e8"
+      ha-card-box-shadow: "0px 0px 0px 1px #e1e4e8"
+      paper-card-background-color: var(--card-background-color)
+      paper-dialog-background-color: var(--card-background-color)
+      paper-listbox-background-color: var(--card-background-color)
+
+      # Switch / Toggle
+      switch-checked-button-color: var(--primary-color)
+      switch-checked-track-color: var(--primary-color)
+      switch-unchecked-button-color: "#6a737d"
+      switch-unchecked-track-color: "#6a737d"
+      paper-toggle-button-checked-button-color: var(--switch-checked-button-color)
+      paper-toggle-button-checked-bar-color: var(--switch-checked-track-color)
+      paper-toggle-button-unchecked-button-color: var(--switch-unchecked-button-color)
+      paper-toggle-button-unchecked-bar-color: var(--switch-unchecked-track-color)
+
+      # Sliders
+      paper-slider-knob-color: var(--primary-color)
+      paper-slider-knob-start-color: var(--paper-slider-knob-color)
+      paper-slider-pin-color: var(--paper-slider-knob-color)
+      paper-slider-active-color: var(--paper-slider-knob-color)
+      paper-slider-secondary-color: var(--light-primary-color)
+
+      # Table
+      table-row-background-color: var(--primary-background-color)
+      table-row-alternative-background-color: var(--secondary-background-color)
+      data-table-background-color: var(--primary-background-color)
+
+      # Tabs
+      ha-tab-active-text-color: var(--primary-color)
+      ha-tab-indicator-color: var(--primary-color)
+
+      # Code / Editor
+      markdown-code-background-color: "#FFFFFF"
+      code-editor-background-color: "#FFFFFF"
+
+      # MDC misc
+      mdc-checkbox-unchecked-color: "#6a737d"
+      mdc-radio-unchecked-color: "#6a737d"
+
+      # Semantic colors
+      red-color: "#d73a49"
+      green-color: "#28a745"
+      yellow-color: "#ffd33d"
+      blue-color: "var(--primary-color)"
+      orange-color: "#f66a0a"
+      # [FIX] Funktionale HA-Token ergänzt (Badges, Alerts, Notifications)
+      error-color: "var(--red-color)"
+      warning-color: "var(--yellow-color)"
+      success-color: "var(--green-color)"
+      info-color: "var(--blue-color)"
+      # Gelb #ffd33d ist als Text/Icon auf Weiß kaum lesbar -> dunkleres Gelb
+      rgb-error-color: "215, 58, 73"
+      rgb-warning-color: "255, 211, 61"
+      rgb-success-color: "40, 167, 69"
+      rgb-info-color: "3, 102, 214"
+
+      # Warn-Text auf hellem Gelb lesbar machen, dunkler Text auf gelben Buttons
+      ha-color-on-warning-quiet: var(--ha-color-orange-30)
+      ha-color-on-warning-normal: var(--ha-color-orange-20)
+      ha-color-on-warning-loud: "#24292e"
+
+      # ha-color primary palette
+      ha-color-primary-05: "#000a15"
+      ha-color-primary-10: "#01142b"
+      ha-color-primary-20: "#012956"
+      ha-color-primary-30: "#024796"
+      ha-color-primary-40: "#0366d6"
+      ha-color-primary-50: "#3585de"
+      ha-color-primary-60: "#5b9ce4"
+      ha-color-primary-70: "#81b2eb"
+      ha-color-primary-80: "#b3d1f3"
+      ha-color-primary-90: "#d9e8f9"
+      ha-color-primary-95: "#ebf3fc"
+
+      # 2026.4: ha-color-neutral palette (ha-input & internal fill tokens)
+      ha-color-neutral-100: "#FFFFFF"
+      ha-color-neutral-99: "#fafbfc"
+      ha-color-neutral-98: "#f6f8fa"
+      ha-color-neutral-95: "#eaeef2"
+      ha-color-neutral-90: "#d0d7de"
+      ha-color-neutral-80: "#b1bac4"
+      ha-color-neutral-70: "#8c959f"
+      ha-color-neutral-60: "#656d76"
+      ha-color-neutral-50: "#57606a"
+      ha-color-neutral-40: "#424a53"
+      ha-color-neutral-30: "#32383f"
+      ha-color-neutral-20: "#24292f"
+      ha-color-neutral-10: "#1b1f24"
+      ha-color-neutral-05: "#0d1117"
+      ha-color-neutral-00: "#000000"
+
+      # Input underlines
+      input-idle-line-color: "#d0d7de"
+      input-hover-line-color: var(--accent-color)
+      input-disabled-line-color: "#e1e4e8"
+
+      # Inputs / Textfields
+      input-fill-color: var(--secondary-background-color)
+      input-disabled-fill-color: var(--secondary-background-color)
+      input-ink-color: var(--primary-text-color)
+      input-label-ink-color: var(--secondary-text-color)
+      input-disabled-ink-color: var(--disabled-text-color)
+      input-dropdown-icon-color: var(--secondary-text-color)
+      input-outlined-idle-border-color: var(--divider-color)
+      input-outlined-hover-border-color: var(--accent-color)
+      input-outlined-disabled-border-color: var(--divider-color)
+
+      # 2026.4: ha-input form background tokens
+
+      # Expansion Panels (Trigger/Bedingung/Aktion-Blöcke)
+      expansion-panel-background-color: "#FFFFFF"
+      expansion-panel-summary-background-color: "#f6f8fa"
+      expansion-panel-border-color: "#e1e4e8"
+
+      # Chips (Entity/Device/Service-Selector)
+      chip-background-color: "#f6f8fa"
+      chip-text-color: "#2f363d"
+      chip-icon-color: "#6a737d"
+      chip-border-color: "#e1e4e8"
+      chip-box-shadow: none
+
+      # ha-alert (Hinweisboxen im Automation Editor)
+      ha-alert-info-color: "#dbeafe"
+      ha-alert-info-border-color: "#93c5fd"
+      ha-alert-warning-color: "#fef9c3"
+      ha-alert-warning-border-color: "#fde047"
+      ha-alert-error-color: "#fee2e2"
+      ha-alert-error-border-color: "#fca5a5"
+      ha-alert-success-color: "#dcfce7"
+      ha-alert-success-border-color: "#86efac"
+
+      # Drag-over-Feedback
+      drag-handle-color: "#8c959f"
+      mdc-ripple-color: var(--primary-color)
+
+      # ===== v2: Barrierefreiheit & Kontinuität (Hell) =====
+      # Grundfarben bleiben unverändert, angepasst werden nur abgeleitete Tokens.
+      # Statusfarben als Text/Icon: dunklere Stufe desselben Farbtons (>= 4.5:1 auf Weiß)
+      #warning-color: "#9a6700"
+      #success-color: var(--ha-color-green-50)
+      #rgb-warning-color: "154, 103, 0"
+      #rgb-success-color: "34, 134, 58"
+      # "quiet"/"plain"-Buttons, Tabs: Text eine Stufe dunkler (vorher 3.0-3.8:1)
+      ha-color-on-primary-quiet: var(--ha-color-primary-40)
+      # Quiet-Buttons: hellere Fläche statt primary-90 (4.35 -> 4.8:1)
+      wa-color-brand-fill-quiet: var(--ha-color-fill-primary-quiet-resting)
+      ha-color-on-primary-normal: var(--ha-color-primary-30)
+      ha-color-on-neutral-quiet: var(--ha-color-neutral-40)
+      ha-color-on-danger-quiet: var(--ha-color-red-40)
+      ha-color-on-success-quiet: var(--ha-color-green-40)
+      # Eingabefelder wie im Dunkelmodus leicht vom Kartenhintergrund abgesetzt
+      ha-color-form-background: "#f6f8fa"
+      ha-color-form-background-hover: "#eaeef2"
+      ha-color-form-background-disabled: "#eaeef2"
+      # Aus-Zustand (Kachel-Icons, Control-Switch) = Deaktiviert-Text des Themes
+      disabled-color: var(--disabled-text-color)
+      # Rahmen von Expansion-Panels / Chips wie Kartenrahmen
+      outline-color: var(--divider-color)
+      outline-hover-color: "#d0d7de"
+      # Code-Editor: Kommentarfarbe wie GitHub (vorher #777 = 4.48:1)
+      codemirror-comment: "#6e7781"
+
+    dark:
+      # Header
+      app-header-background-color: "#161B22"
+      app-header-text-color: "#f0f6fc"
+      app-theme-color: "#06090F"
+
+      # Main Interface Colors
+      primary-color: "#1F6FEB"
+      light-primary-color: "#79b8ff"
+      dark-primary-color: "#005cc5"
+      primary-background-color: "#06090F"
+      secondary-background-color: "#21262D"
+      divider-color: "#30363d"
+      accent-color: var(--primary-color)
+
+      # Text
+      primary-text-color: "#C3CBD4"
+      secondary-text-color: "#959da5"
+      text-primary-color: "#f6f8fa"
+      disabled-text-color: "#8b949e"
+
+      # 2026.10: semantische Text-/Surface-Tokens an Theme koppeln
+      # (Default im Dunkelmodus: ha-color-text-primary = reines Weiss)
+      ha-color-text-primary: var(--primary-text-color)
+      ha-color-text-secondary: var(--secondary-text-color)
+      ha-color-text-disabled: var(--disabled-text-color)
+      ha-color-surface-default: var(--card-background-color)
+      rgb-accent-color: "31, 111, 235"
+
+      # Sidebar
+      sidebar-background-color: "#0D1117"
+      sidebar-icon-color: "#8b949e"
+      sidebar-text-color: "#C3CBD4"
+      sidebar-selected-background-color: "#21262D"
+      sidebar-selected-icon-color: var(--orange-color)
+      sidebar-selected-text-color: "#c9d1d9"
+
+      # Icons / States
+      state-icon-color: "#8b949e"
+      state-icon-active-color: var(--primary-color)
+      state-icon-unavailable-color: var(--disabled-text-color)
+      state-inactive-color: var(--disabled-text-color)
+      paper-item-icon-color: var(--state-icon-color)
+      paper-item-icon-active-color: var(--state-icon-active-color)
+
+      # Cards / Surfaces
+      card-background-color: "#21262D"
+      ha-card-background: var(--card-background-color)
+      ha-card-border-radius: "6px"
+      ha-card-border-width: "1px"
+      ha-card-border-color: "#30363d"
+      # [FIX] Einheit auf px vereinheitlicht (war: "0rem 0rem 0rem 0.08rem #30363d")
+      ha-card-box-shadow: "0px 0px 0px 1px #30363d"
+      paper-card-background-color: var(--card-background-color)
+      paper-dialog-background-color: var(--card-background-color)
+      paper-listbox-background-color: var(--card-background-color)
+
+      # Switch / Toggle
+      switch-checked-button-color: var(--primary-color)
+      switch-checked-track-color: var(--primary-color)
+      switch-unchecked-button-color: "#959da5"
+      switch-unchecked-track-color: "#959da5"
+      paper-toggle-button-checked-button-color: var(--switch-checked-button-color)
+      paper-toggle-button-checked-bar-color: var(--switch-checked-track-color)
+      paper-toggle-button-unchecked-button-color: var(--switch-unchecked-button-color)
+      paper-toggle-button-unchecked-bar-color: var(--switch-unchecked-track-color)
+
+      # Sliders
+      paper-slider-knob-color: var(--primary-color)
+      paper-slider-knob-start-color: var(--paper-slider-knob-color)
+      paper-slider-pin-color: var(--paper-slider-knob-color)
+      paper-slider-active-color: var(--paper-slider-knob-color)
+      paper-slider-secondary-color: var(--light-primary-color)
+
+      # Table
+      table-row-background-color: "#0D1117"
+      table-row-alternative-background-color: "#161B22"
+      data-table-background-color: "#0D1117"
+
+      # Tabs
+      ha-tab-active-text-color: var(--orange-color)
+      ha-tab-indicator-color: var(--orange-color)
+
+      # Code / Editor
+      markdown-code-background-color: "#161B22"
+      code-editor-background-color: "#161B22"
+
+      # MDC misc
+      mdc-checkbox-unchecked-color: "#8b949e"
+      mdc-radio-unchecked-color: "#8b949e"
+
+      # Semantic colors
+      red-color: "#d73a49"
+      green-color: "#28a745"
+      yellow-color: "#dbab09"
+      blue-color: "var(--primary-color)"
+      orange-color: "#F78166"
+      # [FIX] Funktionale HA-Token ergänzt (Badges, Alerts, Notifications)
+      error-color: "var(--red-color)"
+      warning-color: "var(--yellow-color)"
+      success-color: "var(--green-color)"
+      info-color: "var(--blue-color)"
+
+      rgb-error-color: "215, 58, 73"
+      rgb-warning-color: "219, 171, 9"
+      rgb-success-color: "40, 167, 69"
+      rgb-info-color: "31, 111, 235"
+
+      # ha-color primary palette
+      ha-color-primary-05: "#030b17"
+      ha-color-primary-10: "#06162f"
+      ha-color-primary-20: "#0c2c5e"
+      ha-color-primary-30: "#164ea4"
+      ha-color-primary-40: "#1F6FEB"
+      ha-color-primary-50: "#4c8cef"
+      ha-color-primary-60: "#6da1f2"
+      ha-color-primary-70: "#8fb7f5"
+      ha-color-primary-80: "#bcd4f9"
+      ha-color-primary-90: "#dde9fc"
+      ha-color-primary-95: "#edf3fd"
+
+      # Dark neutral palette — Helligkeit an HA-Kernpalette angeglichen
+      # (HA nutzt im Dunkelmodus z.B. neutral-60 für Icon-Buttons und
+      #  neutral-60/70 für neutrale Buttons; die alte Palette war 1-2 Stufen zu dunkel)
+      ha-color-neutral-100: "#FFFFFF"
+      ha-color-neutral-99: "#F0F6FC"
+      ha-color-neutral-98: "#F0F6FC"
+      ha-color-neutral-95: "#F0F6FC"
+      ha-color-neutral-90: "#E6EDF3"
+      ha-color-neutral-80: "#C9D1D9"
+      ha-color-neutral-70: "#B1BAC4"
+      ha-color-neutral-60: "#8B949E"
+      ha-color-neutral-50: "#6E7681"
+      ha-color-neutral-40: "#57606A"
+      ha-color-neutral-30: "#484F58"
+      ha-color-neutral-20: "#30363D"
+      ha-color-neutral-10: "#161B22"
+      ha-color-neutral-05: "#0D1117"
+      ha-color-neutral-00: "#010409"
+
+      # Rahmen wie bisher (= divider), sonst durch neue Palette heller
+      ha-color-border-neutral-quiet: "#30363D"
+
+      # /config/integrations: Hover der Kacheln (ha-card:hover nutzt diesen Token)
+      # HA-Default im Dunkelmodus = neutral-05 -> fast schwarzes Loch auf #21262D
+      ha-color-fill-neutral-quiet-resting: "#30363D"
+
+      # Target picker / list hover
+      mdc-list-item-hover-state-layer-color: "#C9D1D9"
+      mdc-list-item-hover-state-layer-opacity: "0.06"
+      mdc-list-item-selected-state-layer-color: var(--primary-color)
+      mdc-list-item-selected-state-layer-opacity: "0.10"
+
+      # Form surfaces etwas dunkler und konsistenter
+      ha-color-form-background: "#161B22"
+      ha-color-form-background-hover: "#21262D"
+      ha-color-form-background-disabled: "#0D1117"
+
+      # Input underlines
+      input-idle-line-color: "#30363d"
+      input-hover-line-color: var(--accent-color)
+      input-disabled-line-color: "#30363d"
+
+      # Inputs / Textfields
+      input-fill-color: var(--secondary-background-color)
+      input-disabled-fill-color: var(--secondary-background-color)
+      input-ink-color: var(--primary-text-color)
+      input-label-ink-color: var(--secondary-text-color)
+      input-disabled-ink-color: var(--disabled-text-color)
+      input-dropdown-icon-color: var(--secondary-text-color)
+      input-outlined-idle-border-color: var(--divider-color)
+      input-outlined-hover-border-color: var(--accent-color)
+      input-outlined-disabled-border-color: var(--divider-color)
+
+      # Expansion Panels (Trigger/Bedingung/Aktion-Blöcke)
+      # [WICHTIG] Bewusst dunkler als card-background, sonst unsichtbar
+      expansion-panel-background-color: "#161b22"
+      expansion-panel-summary-background-color: "#21262d"
+      expansion-panel-border-color: "#30363d"
+
+      # Chips (Entity/Device/Service-Selector)
+      chip-background-color: "#21262d"
+      chip-text-color: "#C3CBD4"
+      chip-icon-color: "#8b949e"
+      chip-border-color: "#30363d"
+      chip-box-shadow: none
+
+      # ha-alert (Hinweisboxen im Automation Editor)
+      ha-alert-info-color: "#0c2c5e"
+      ha-alert-info-border-color: "#1F6FEB"
+      ha-alert-warning-color: "#2d2002"
+      ha-alert-warning-border-color: "#dbab09"
+      ha-alert-error-color: "#2d0a0a"
+      ha-alert-error-border-color: "#d73a49"
+      ha-alert-success-color: "#052e16"
+      ha-alert-success-border-color: "#28a745"
+
+      # Drag-over-Feedback
+      drag-handle-color: "#8b949e"
+      mdc-ripple-color: var(--primary-color)
+
+      # ===== v2: Barrierefreiheit & Kontinuität (Dunkel) =====
+      # Grundfarben bleiben unverändert, angepasst werden nur abgeleitete Tokens.
+      # Status als Text/Icon: hellere Stufe (Fehler #d73a49 auf Karte nur 3.3:1)
+      #error-color: var(--ha-color-red-70)
+      #info-color: var(--ha-color-primary-60)
+      #rgb-error-color: "249, 117, 131"
+      #rgb-info-color: "109, 161, 242"
+      # Links in Markdown-Karten (primary #1F6FEB auf Karte nur 3.3:1)
+      markdown-link-color: var(--ha-color-primary-60)
+      # Sidebar-Zähler: weiß statt #f6f8fa auf Akzent (4.35 -> 4.6:1)
+      text-accent-color: "#ffffff"
+      # Buttons "normal": Text eine Stufe heller (vorher ~4.1:1)
+      ha-color-on-danger-normal: var(--ha-color-red-70)
+      ha-color-on-success-normal: var(--ha-color-green-70)
+      # Neutrale gefüllte Buttons: dunkler Text auf hellgrauer Fläche (vorher 3.1 / 2.0:1)
+      wa-color-neutral-on-loud: "#0d1117"
+      # Warn-Buttons: dunkler Text, Hover heller statt dunkler (vorher 2.3:1)
+      ha-color-on-warning-loud: "#0d1117"
+      ha-color-fill-warning-loud-hover: var(--ha-color-orange-50)
+      ha-color-fill-warning-loud-active: var(--ha-color-orange-40)
+      disabled-color: "#6e7681"
+      outline-color: var(--divider-color)
+      outline-hover-color: "#484f58"
+      codemirror-comment: "#8b949e"
+
+  # ===== v2: Bedienelemente auf die neuen Variablen abbilden =====
+  # ha-switch liest switch-* nicht mehr; Theme-Absicht (Primärfarbe) wiederherstellen
+  ha-switch-checked-background-color: var(--switch-checked-track-color)
+  ha-switch-checked-border-color: var(--switch-checked-track-color)
+  ha-switch-checked-background-color-hover: var(--dark-primary-color)
+  ha-switch-checked-border-color-hover: var(--dark-primary-color)
+  ha-switch-checked-thumb-background-color: "#ffffff"
+  ha-switch-checked-thumb-border-color: "#ffffff"
+  ha-switch-thumb-background-color: var(--switch-unchecked-button-color)
+  ha-switch-thumb-border-color: var(--switch-unchecked-button-color)
+  ha-switch-border-color: var(--switch-unchecked-track-color)
+  # Checkbox / Radio lesen mdc-*-unchecked-color nicht mehr
+  ha-checkbox-border-color: var(--mdc-checkbox-unchecked-color)
+  ha-radio-option-border-color: var(--mdc-radio-unchecked-color)
+
+  # Global
+  lovelace-background: var(--primary-background-color)
+  app-header-selection-bar-color: var(--ha-tab-indicator-color)
+
+  # Status-Paletten im GitHub-Stil (ersetzen HAs Kernfarben rot/orange/grün)
+  # danger -> rot, success -> grün, warning nutzt bei HA die "orange"-Palette,
+  # hier mit den Gelbtönen des Themes belegt (passend zu warning-color)
+  ha-color-red-05: "#2d0a0a"
+  ha-color-red-10: "#4a1014"
+  ha-color-red-20: "#86181d"
+  ha-color-red-30: "#9e1c23"
+  ha-color-red-40: "#b31d28"
+  ha-color-red-50: "#d73a49"
+  ha-color-red-60: "#ea4a5a"
+  ha-color-red-70: "#f97583"
+  ha-color-red-80: "#fdaeb7"
+  ha-color-red-90: "#ffdce0"
+  ha-color-red-95: "#ffeef0"
+
+  ha-color-green-05: "#052e16"
+  ha-color-green-10: "#0f3a1e"
+  ha-color-green-20: "#144620"
+  ha-color-green-30: "#165c26"
+  ha-color-green-40: "#176f2c"
+  ha-color-green-50: "#22863a"
+  ha-color-green-60: "#28a745"
+  ha-color-green-70: "#34d058"
+  ha-color-green-80: "#85e89d"
+  ha-color-green-90: "#bef5cb"
+  ha-color-green-95: "#e6ffed"
+
+  ha-color-orange-05: "#2d2002"
+  ha-color-orange-10: "#3d2c04"
+  ha-color-orange-20: "#5c4307"
+  ha-color-orange-30: "#735c0f"
+  ha-color-orange-40: "#b08800"
+  ha-color-orange-50: "#dbab09"
+  ha-color-orange-60: "#f9c513"
+  ha-color-orange-70: "#ffd33d"
+  ha-color-orange-80: "#ffea7f"
+  ha-color-orange-90: "#fff5b1"
+  ha-color-orange-95: "#fffbdd"
+
+  # Fonts
+  ha-font-family-body: "Roboto, Noto, sans-serif"
+  ha-font-family-heading: var(--ha-font-family-body)
+  ha-font-family-code: "monospace"
+  ha-font-family-longform: "ui-sans-serif, system-ui, sans-serif"
+  ha-font-smoothing: antialiased
+  ha-moz-osx-font-smoothing: grayscale
+
+  # Material / MDC core
+  mdc-theme-primary: var(--primary-color)
+  mdc-theme-secondary: var(--accent-color)
+  mdc-theme-background: var(--primary-background-color)
+  mdc-theme-surface: var(--card-background-color)
+  mdc-theme-on-primary: var(--text-primary-color)
+  mdc-theme-on-secondary: var(--text-primary-color)
+  mdc-theme-on-surface: var(--primary-text-color)
+  mdc-theme-error: var(--red-color)
+
+  mdc-theme-text-primary-on-background: var(--primary-text-color)
+  mdc-theme-text-secondary-on-background: var(--secondary-text-color)
+  mdc-theme-text-disabled-on-background: var(--disabled-text-color)
+
+  # MDC Textfield tokens (Compat-Shim, deprecated nach 2026.5)
+  mdc-text-field-fill-color: var(--input-fill-color)
+  mdc-text-field-ink-color: var(--input-ink-color)
+  mdc-text-field-label-ink-color: var(--input-label-ink-color)
+  mdc-text-field-idle-line-color: var(--input-idle-line-color)
+  mdc-text-field-hover-line-color: var(--input-hover-line-color)
+  mdc-text-field-disabled-ink-color: var(--input-disabled-ink-color)
+  mdc-text-field-outlined-idle-border-color: var(--input-outlined-idle-border-color)
+  mdc-text-field-outlined-hover-border-color: var(--input-outlined-hover-border-color)
+  mdc-text-field-outlined-disabled-border-color: var(--input-outlined-disabled-border-color)
+
+  # MDC Select tokens (Compat-Shim, deprecated nach 2026.5)
+  mdc-select-fill-color: var(--input-fill-color)
+  mdc-select-ink-color: var(--primary-text-color)
+  mdc-select-label-ink-color: var(--secondary-text-color)
+  mdc-select-idle-line-color: var(--input-idle-line-color)
+  mdc-select-dropdown-icon-color: var(--input-dropdown-icon-color)
+  mdc-select-hover-line-color: var(--input-hover-line-color)
+
+  # Dropdown menu surface + list items
+  mdc-menu-surface-fill-color: var(--card-background-color)
+  mdc-list-item-primary-text-color: var(--primary-text-color)
+  mdc-list-item-secondary-text-color: var(--secondary-text-color)
+  mdc-list-item-graphic-fill-color: var(--state-icon-color)
+
+  # Hover/Selected state layers
+  mdc-list-item-hover-state-layer-color: var(--primary-color)
+  mdc-list-item-hover-state-layer-opacity: "0.08"
+  mdc-list-item-selected-state-layer-color: var(--primary-color)
+  mdc-list-item-selected-state-layer-opacity: "0.12"
+
+  # Dialog surface
+  ha-dialog-surface-background: var(--card-background-color)
+  dialog-box-shadow: var(--ha-card-box-shadow)
+
+  # Misc
+  lumo-body-text-color: var(--primary-text-color)
+  codemirror-property: var(--accent-color)
+  clear-background-color: var(--card-background-color)
+  more-info-header-background: var(--card-background-color)
